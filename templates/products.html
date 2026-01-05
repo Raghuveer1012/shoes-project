@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+
+{% block title %}Shop All Footwear | ShoeStore{% endblock %}
+
+{% block breadcrumb %}Products{% endblock %}
+
+{% block content %}
+<div class="flex flex-col lg:flex-row gap-8">
+    
+    <aside class="w-full lg:w-64 space-y-8 flex-shrink-0">
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+            <h3 class="font-bold text-slate-900 mb-4 flex items-center">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>
+                Filters
+            </h3>
+            
+            <div class="space-y-3 mb-8">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Categories</h4>
+                <div class="space-y-2">
+                    <label class="flex items-center text-sm text-slate-600 hover:text-blue-600 cursor-pointer">
+                        <input type="checkbox" class="rounded border-slate-300 text-blue-600 focus:ring-blue-500 mr-2"> Running
+                    </label>
+                    <label class="flex items-center text-sm text-slate-600 hover:text-blue-600 cursor-pointer">
+                        <input type="checkbox" class="rounded border-slate-300 text-blue-600 focus:ring-blue-500 mr-2" checked> Casual
+                    </label>
+                    <label class="flex items-center text-sm text-slate-600 hover:text-blue-600 cursor-pointer">
+                        <input type="checkbox" class="rounded border-slate-300 text-blue-600 focus:ring-blue-500 mr-2"> Sports
+                    </label>
+                </div>
+            </div>
+
+            <div class="space-y-3">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Price Range</h4>
+                <input type="range" class="w-full h-1.5 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-blue-600">
+                <div class="flex justify-between text-xs font-medium text-slate-500">
+                    <span>₹999</span>
+                    <span>₹9,999</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <div class="flex-grow">
+        <div class="flex flex-col sm:flex-row justify-between items-center mb-8 gap-4">
+            <h2 class="text-2xl font-extrabold text-slate-900">Our Collection <span class="text-slate-400 font-normal text-sm ml-2">(24 Items)</span></h2>
+            <div class="flex items-center space-x-4 w-full sm:w-auto">
+                <select class="bg-white border border-slate-200 text-sm rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500/20">
+                    <option>Sort by: Featured</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Newest Arrivals</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-8">
+            
+            <div class="group">
+                <div class="relative aspect-square overflow-hidden bg-slate-100 rounded-2xl mb-4 shadow-sm">
+                    <span class="absolute top-4 left-4 z-10 bg-blue-600 text-white text-[10px] font-bold px-2 py-1 rounded uppercase tracking-tighter">New Arrival</span>
+                    <button class="absolute top-4 right-4 z-10 p-2 bg-white rounded-full shadow-md text-slate-400 hover:text-red-500 transition-colors opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 duration-300">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </button>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Running Shoes">
+                    <div class="absolute inset-x-0 bottom-0 p-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <button class="w-full bg-slate-900 text-white py-3 rounded-xl font-bold text-sm hover:bg-blue-600 transition-colors shadow-xl">Quick Add</button>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="font-bold text-slate-900 group-hover:text-blue-600 transition-colors cursor-pointer text-lg">Running Elite X</h3>
+                        <p class="font-bold text-slate-900">₹3,999</p>
+                    </div>
+                    <p class="text-xs text-slate-400 uppercase tracking-widest font-semibold">Performance • Running</p>
+                </div>
+            </div>
+
+            <div class="group">
+                <div class="relative aspect-square overflow-hidden bg-slate-100 rounded-2xl mb-4 shadow-sm">
+                    <span class="absolute top-4 left-4 z-10 bg-orange-500 text-white text-[10px] font-bold px-2 py-1 rounded uppercase tracking-tighter">Sale -20%</span>
+                    <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Casual Shoes">
+                    <div class="absolute inset-x-0 bottom-0 p-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <button class="w-full bg-slate-900 text-white py-3 rounded-xl font-bold text-sm hover:bg-blue-600 transition-colors shadow-xl">Quick Add</button>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="font-bold text-slate-900 group-hover:text-blue-600 transition-colors cursor-pointer text-lg">Urban Minimalist</h3>
+                        <div class="text-right">
+                            <p class="font-bold text-slate-900">₹2,499</p>
+                            <p class="text-xs text-slate-400 line-through font-medium">₹3,199</p>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-400 uppercase tracking-widest font-semibold">Lifestyle • Casual</p>
+                </div>
+            </div>
+
+            <div class="group">
+                <div class="relative aspect-square overflow-hidden bg-slate-100 rounded-2xl mb-4 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Sports Shoes">
+                    <div class="absolute inset-x-0 bottom-0 p-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <button class="w-full bg-slate-900 text-white py-3 rounded-xl font-bold text-sm hover:bg-blue-600 transition-colors shadow-xl">Quick Add</button>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="font-bold text-slate-900 group-hover:text-blue-600 transition-colors cursor-pointer text-lg">Court Pro High</h3>
+                        <p class="font-bold text-slate-900">₹4,999</p>
+                    </div>
+                    <p class="text-xs text-slate-400 uppercase tracking-widest font-semibold">Training • Sports</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+{% endblock %}

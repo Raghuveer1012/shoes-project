@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+
+{% block title %}Our Story | ShoeStore{% endblock %}
+
+{% block breadcrumb %}About Us{% endblock %}
+
+{% block content %}
+<section class="py-12">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="space-y-6">
+            <span class="text-blue-600 font-bold tracking-widest uppercase text-sm">Since 2026</span>
+            <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 leading-tight">
+                Redefining the way the world <span class="text-blue-600">walks.</span>
+            </h2>
+            <p class="text-lg text-slate-600 leading-relaxed">
+                ShoeStore started with a simple idea: high-quality footwear shouldn't be a luxury accessible to only a few. We combine cutting-edge Django technology with artisan craftsmanship to deliver a modern shopping experience.
+            </p>
+            <p class="text-slate-600 leading-relaxed">
+                Whether you're hitting the pavement for a morning run or walking into a high-stakes boardroom meeting, our collection is curated to ensure you never have to choose between comfort and style.
+            </p>
+            
+            <div class="grid grid-cols-3 gap-4 pt-6">
+                <div>
+                    <p class="text-2xl font-bold text-slate-900">10k+</p>
+                    <p class="text-xs text-slate-500 uppercase tracking-wide">Happy Steps</p>
+                </div>
+                <div>
+                    <p class="text-2xl font-bold text-slate-900">50+</p>
+                    <p class="text-xs text-slate-500 uppercase tracking-wide">Top Brands</p>
+                </div>
+                <div>
+                    <p class="text-2xl font-bold text-slate-900">24/7</p>
+                    <p class="text-xs text-slate-500 uppercase tracking-wide">Support</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="relative">
+            <div class="absolute -bottom-6 -left-6 w-64 h-64 bg-blue-100 rounded-2xl -z-10"></div>
+            <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?q=80&w=800&auto=format&fit=crop" 
+                 alt="Craftsmanship" 
+                 class="rounded-2xl shadow-2xl w-full object-cover h-[500px]">
+            <div class="absolute top-1/2 -right-8 transform -translate-y-1/2 hidden md:block">
+                <div class="bg-white p-6 rounded-xl shadow-xl border border-slate-100">
+                    <p class="text-blue-600 font-bold text-xl italic">"Quality is never an accident."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-20 border-t border-slate-200 mt-20">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 class="text-3xl font-bold mb-4">Our Core Values</h2>
+        <p class="text-slate-500">The principles that guide every pair we ship.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div class="text-center group">
+            <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300 transform group-hover:rotate-12">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04 Pel6 6 0 00-1.838 12.33a11.954 11.954 0 007.398 3.68 11.954 11.954 0 007.398-3.68A6 6 0 0017.618 4.016z"></path></svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Sustainability</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+                We are committed to reducing our carbon footprint by using eco-friendly packaging and ethical sourcing.
+            </p>
+        </div>
+
+        <div class="text-center group">
+            <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300 transform group-hover:rotate-12">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Innovation</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+                Utilizing the latest in sole-technology to provide ergonomic support that lasts all day.
+            </p>
+        </div>
+
+        <div class="text-center group">
+            <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300 transform group-hover:rotate-12">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Customer First</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+                Our support team is always ready to help. If your shoes don't fit perfectly, we'll make it right.
+            </p>
+        </div>
+    </div>
+</section>
+{% endblock %}
